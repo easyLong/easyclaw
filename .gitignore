@@ -1,0 +1,4 @@
+dist/
+.easyclaw/
+.mvp/
+node_modules/
